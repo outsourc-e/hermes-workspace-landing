@@ -43,6 +43,8 @@ export function AuroraCard() {
   const returnFocusRef = useRef<Element | null>(null);
 
   useEffect(() => {
+    // Read after mount so the static HTML and the first render match.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setVisible(!isDismissed());
   }, []);
 
