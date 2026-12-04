@@ -24,9 +24,8 @@ export function AuroraBar() {
     >
       <div className="mx-auto flex w-full max-w-6xl items-center gap-3 px-4 py-2 md:px-10">
         <p className="min-w-0 flex-1 text-xs leading-relaxed tracking-tight text-[var(--muted-strong)] md:text-center md:text-sm">
-          <span className="mr-2 rounded-sm border border-[var(--brand-line)] px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-[var(--brand)]">
-            New
-          </span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/aurora/aurora.webp" alt="" width={20} height={20} className="aurora-bar-face" />
           From the maker of Hermes Workspace:{" "}
           <strong className="font-semibold text-[var(--foreground)]">Aurora</strong>
           <span className="hidden sm:inline">
