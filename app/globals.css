@@ -312,3 +312,8 @@ body::before {
   .reveal-block { opacity: 1; transform: none; transition: none; }
   .animate-logo-bounce { animation: none; }
 }
+
+/* Aurora announcement bar: hidden once dismissed (see app/components/aurora-bar.tsx) */
+html[data-aurora-bar='dismissed'] .aurora-bar {
+  display: none;
+}

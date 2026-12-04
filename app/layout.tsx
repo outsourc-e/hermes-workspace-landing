@@ -50,6 +50,13 @@ export default function RootLayout({
         document.documentElement.style.colorScheme = 'light';
       }
     })();
+    (() => {
+      try {
+        if (localStorage.getItem('hermes-workspace-landing-aurora-bar') === 'dismissed') {
+          document.documentElement.setAttribute('data-aurora-bar', 'dismissed');
+        }
+      } catch {}
+    })();
   `;
 
   return (
